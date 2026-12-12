@@ -34,6 +34,19 @@ Accepted input: a JSON file containing the result of an MCP `tools/list` call
 
 Exit code is `1` when a finding at or above the `--fail-on` severity exists, otherwise `0`.
 
+### Definition drift ("rug pull")
+
+Hash-pin the tool definitions you have reviewed, then compare every later scan
+against that approval baseline:
+
+    mcp-audit tools.json --approve .mcp-audit-baseline.json   # record approval
+    mcp-audit tools.json --baseline .mcp-audit-baseline.json  # alert on drift
+
+Each tool's name, description, and input schema is hashed with SHA-256. Any
+change triggers a `drift-changed` finding ("tool X changed since approval"), while
+tools added or removed since approval are reported separately. After an intended
+change, re-run `--approve` to accept the new definitions.
+
 ### Example
 
     $ mcp-audit samples/malicious_server.json
@@ -58,7 +71,7 @@ Exit code is `1` when a finding at or above the `--fail-on` severity exists, oth
 | Invisible Unicode characters | LLM03 / ASI04, LLM01 / ASI01 | done |
 | Over-broad capabilities (exec, files, network, destructive) | LLM06 / ASI02 | done |
 | Weak argument schemas | LLM06 / ASI02, LLM05 | done |
-| Definition drift ("rug pull") via hash pinning | ASI04 | roadmap |
+| Definition drift ("rug pull") via hash pinning | ASI04 | done |
 | Dependency risk (unpinned packages, audit) | LLM03 / ASI04 | roadmap |
 | Hardcoded secrets in config | LLM02 | roadmap |
 | SARIF output for GitHub code scanning | n/a | roadmap |

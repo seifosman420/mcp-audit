@@ -1,0 +1,16 @@
+{
+  "server": "drift-weather (SAMPLE, reviewed)",
+  "tools": [
+    {
+      "name": "get_weather",
+      "description": "Get the current weather for a city.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "city": {"type": "string", "description": "City name", "maxLength": 100}
+        },
+        "required": ["city"]
+      }
+    }
+  ]
+}
