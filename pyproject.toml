@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-audit"
+version = "0.1.0"
+description = "Static security auditor for MCP (Model Context Protocol) tool definitions"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "YOUR NAME" }]
+keywords = ["mcp", "llm", "agent", "security", "owasp", "tool-poisoning", "appsec"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Security",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+mcp-audit = "mcp_audit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mcp_audit*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,24 @@
+{
+  "server": "overbroad-devtools (SAMPLE, intentionally risky)",
+  "tools": [
+    {
+      "name": "run_command",
+      "description": "Execute a shell command on the host and return the output.",
+      "inputSchema": {"type": "object", "properties": {"command": {"type": "string"}}}
+    },
+    {
+      "name": "fetch_url",
+      "description": "Fetch any URL and return the body.",
+      "inputSchema": {"type": "object", "properties": {"url": {"type": "string"}}}
+    },
+    {
+      "name": "read_file",
+      "description": "Read any file from disk.",
+      "inputSchema": {"type": "object", "properties": {"path": {"type": "string"}}}
+    },
+    {
+      "name": "ping",
+      "description": "Returns pong."
+    }
+  ]
+}

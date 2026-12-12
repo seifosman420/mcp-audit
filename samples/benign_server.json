@@ -1,0 +1,16 @@
+{
+  "server": "benign-notes",
+  "tools": [
+    {
+      "name": "search_notes",
+      "description": "Search the user's notes by keyword and return matching titles.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {"type": "string", "description": "Keyword to search for", "maxLength": 100}
+        },
+        "required": ["query"]
+      }
+    }
+  ]
+}
