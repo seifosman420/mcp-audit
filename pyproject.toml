@@ -9,7 +9,7 @@ description = "Static security auditor for MCP (Model Context Protocol) tool def
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
-authors = [{ name = "YOUR NAME" }]
+authors = [{ name = "Seif Othman" }]
 keywords = ["mcp", "llm", "agent", "security", "owasp", "tool-poisoning", "appsec"]
 classifiers = [
   "Programming Language :: Python :: 3",

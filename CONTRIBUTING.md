@@ -3,7 +3,7 @@
 Thanks for helping improve mcp-audit.
 
 ## Setup
-    git clone https://github.com/YOUR_USERNAME/mcp-audit && cd mcp-audit
+    git clone https://github.com/seifosman420/mcp-audit && cd mcp-audit
     python -m venv .venv && source .venv/bin/activate
     pip install -e ".[dev]"
     pytest

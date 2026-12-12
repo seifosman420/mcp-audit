@@ -1,6 +1,6 @@
 # mcp-audit
 
-[![CI](https://github.com/YOUR_USERNAME/mcp-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/mcp-audit/actions/workflows/ci.yml)
+[![CI](https://github.com/seifosman420/mcp-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/seifosman420/mcp-audit/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -19,7 +19,7 @@ over-privileged tool widens the damage when an agent is hijacked by any other ro
 
 ## Install
 
-    git clone https://github.com/YOUR_USERNAME/mcp-audit
+    git clone https://github.com/seifosman420/mcp-audit
     cd mcp-audit
     pip install -e .
 
